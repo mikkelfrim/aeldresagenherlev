@@ -1,0 +1,2 @@
+Læg jeres eget logo her med det præcise filnavn: logo.png
+index.html viser billedet fra img/logo.png.
